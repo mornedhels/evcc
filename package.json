@@ -28,7 +28,7 @@
     "@lezer/highlight": "^1.2.3",
     "@popperjs/core": "^2.11.8",
     "@unhead/vue": "^2.1.17",
-    "axios": "^1.20.0",
+    "axios": "^1.23.0",
     "bootstrap": "^5.3.8",
     "canvas-confetti": "^1.9.4",
     "countup.js": "^2.10.1",
